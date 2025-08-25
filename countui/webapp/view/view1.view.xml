@@ -1,0 +1,43 @@
+<mvc:View
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    controllerName="countui.controller.View1">
+
+    <Page title="Customer Login">
+        <content>
+            <!-- FlexBox for Center Alignment -->
+            <FlexBox
+                alignItems="Center"
+                justifyContent="Center"
+                width="100%"
+                height="100%">
+                
+                <!-- The box itself -->
+                <Panel
+                    width="500px"
+                    headerText="Sign In"
+                    class="sapUiMediumMargin">
+                    <content>
+                        <VBox id="vb1" alignItems="Center" justifyContent="Center">
+                            <HBox id="hb2" alignItems="Center" class="sapUiMediumMarginBottom"> 
+                                <Text text="Enter ID: " id="t2" class="sapUiSmallMarginEnd"/>
+                                <Input id="inp2"></Input>
+                            </HBox>
+                            <HBox id="hb3" alignItems="Center" class="sapUiMediumMarginBottom"> 
+                                <Text text="Enter Password: " id="t3" class="sapUiSmallMarginEnd"/>
+                                <Input id="inp3" type="Password"></Input>
+                            </HBox>
+                            <HBox id="hb4" alignItems="Center" class="sapUiMediumMarginBottom"> 
+                                <Button id="login" text="Login" type="Emphasized" press="onLogin"></Button>
+                            </HBox>
+                            <HBox id="hb61" alignItems="Center" justifyContent="Center" class="sapUiMediumMarginBottom"> 
+                                <Text id="t4" text="First time here: " class="sapUiSmallMarginEnd"></Text>
+                                <Button id="gosignup" text="Go to Sign Up" icon="sap-icon://arrow-right" iconFirst="false" press="onSignUp"></Button>
+                            </HBox>
+                        </VBox>
+                    </content>
+                </Panel>
+            </FlexBox>
+        </content>
+    </Page>
+</mvc:View>

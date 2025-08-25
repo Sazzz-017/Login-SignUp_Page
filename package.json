@@ -1,0 +1,17 @@
+{
+    "name": "counter.count",
+    "scripts": {
+        "build": "mbt build --mtar counter.count.mtar",
+        "build:workspaces": "npm run build --workspaces --if-present",
+        "deploy": "cf deploy mta_archives/counter.count.mtar --retries 0",
+        "lint": "npm run lint --workspaces --if-present",
+        "ui5lint": "npm run ui5lint --workspaces --if-present",
+        "start:countui": "npm start --workspace countui"
+    },
+    "dependencies": {
+        "mbt": "^1"
+    },
+    "workspaces": [
+        "countui"
+    ]
+}

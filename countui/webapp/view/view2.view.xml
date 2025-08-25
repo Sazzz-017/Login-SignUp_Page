@@ -1,0 +1,54 @@
+<mvc:View
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  controllerName="countui.controller.View2">
+  <Page title="Customer SignUp">
+        <content>
+            <!-- FlexBox for Center Alignment -->
+            <FlexBox
+                alignItems="Center"
+                justifyContent="Center"
+                width="100%"
+                height="100%">
+                
+                <!-- The box itself -->
+                <Panel
+                    width="500px"
+                    height="500px"
+                    headerText="Sign In"
+                    class="sapUiMediumMargin">
+                    <content>
+                        <VBox id="vb12">
+                            <HBox id="hb12" alignItems="Center" class="sapUiMediumMarginBottom"> 
+                                <Text text="Enter your name: " id="t12" class="sapUiSmallMarginEnd"/>
+                                <Input id="inp12"></Input>
+                            </HBox>
+                            <HBox id="hb22" alignItems="Center" class="sapUiMediumMarginBottom"> 
+                                <Text text="Enter your ID: " id="t22" class="sapUiSmallMarginEnd"/>
+                                <Input id="inp22"></Input>
+                            </HBox>
+                            <HBox id="hb32" alignItems="Center" class="sapUiMediumMarginBottom"> 
+                                <Text text="Enter your SAP Email: " id="t32" class="sapUiSmallMarginEnd"/>
+                                <Input id="inp32"></Input>
+                            </HBox>
+                            <HBox id="hb42" alignItems="Center" class="sapUiMediumMarginBottom"> 
+                                <Text text="Enter a password: " id="t42" class="sapUiSmallMarginEnd"/>
+                                <Input id="inp42" type="Password"></Input>
+                            </HBox>
+                            <HBox id="hb52" alignItems="Center" class="sapUiMediumMarginBottom"> 
+                                <Text text="Confirm password: " id="t52" class="sapUiSmallMarginEnd"/>
+                                <Input id="inp52" type="Password"></Input>
+                            </HBox>
+                            <HBox id="hb72" alignItems="Center" justifyContent="Center" class="sapUiMediumMarginBottom"> 
+                                <Button id="save" text="Save" type="Emphasized" press="onSave"></Button>
+                            </HBox>
+                            <HBox id="hb62" alignItems="Center" justifyContent="Center" class="sapUiMediumMarginBottom"> 
+                                <Button id="gologin" text="Go to Login" type="Up" press="onLogin"></Button>
+                            </HBox>
+                        </VBox>
+                    </content>
+                </Panel>
+            </FlexBox>
+        </content>
+    </Page>
+</mvc:View>
